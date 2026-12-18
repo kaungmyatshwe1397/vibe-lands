@@ -19,6 +19,10 @@ A 2D fantasy arena adventure for one or two local players. Explore five stages, 
 
 Press **G** to open the world map, or press **G** during a fight to pause and plan a route. In co-op, players can set separate destinations.
 
+## How Duskbound was built
+
+I built Duskbound using zero-shot prompting with the Astra 6.3 model in Persistent mode in a cloud agent environment.
+
 ## About
 
 Vibe Lands is my home for fun experiments and projects. Projects are grouped by category so it can grow over time.
