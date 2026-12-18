@@ -10,12 +10,12 @@ A collection of small, playful projects made for fun and learning through vibe c
 
 A 2D fantasy arena adventure for one or two local players. Explore five stages, find items and skill upgrades, and restore the valley's beacons.
 
-- **[Play Duskbound](https://kaungmyatshwe1397.github.io/vibe-lands/games/duskbound/duskbound/)** · Works in a modern browser.
-- [Watch the map and gameplay tour](https://kaungmyatshwe1397.github.io/vibe-lands/games/duskbound/map-tour.mp4)
-- [Browse the game source](games/duskbound/)
-- [Read the game guide and controls](games/duskbound/README.md)
+- **[Play Duskbound](https://kaungmyatshwe1397.github.io/Duskbound/)** · Works in a modern browser.
+- [Watch the map and gameplay tour](https://kaungmyatshwe1397.github.io/Duskbound/map-tour.mp4)
+- [Browse the game source](https://github.com/kaungmyatshwe1397/Duskbound)
+- [Read the game guide and controls](https://github.com/kaungmyatshwe1397/Duskbound#play)
 
-[![Watch the Duskbound map and gameplay tour](games/duskbound/world-map.png)](https://kaungmyatshwe1397.github.io/vibe-lands/games/duskbound/map-tour.mp4)
+[![Watch the Duskbound map and gameplay tour](games/duskbound/world-map.png)](https://kaungmyatshwe1397.github.io/Duskbound/map-tour.mp4)
 
 Press **G** to open the world map, or press **G** during a fight to pause and plan a route. In co-op, players can set separate destinations.
 
