@@ -2,84 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#080e21">
-  <title>Duskbound • The Last Minute</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffb632' d='M12 0 24 11 12 24 0 11z'/%3E%3Cpath fill='%23f34b1b' d='m12 4 7 7-7 9-7-9z'/%3E%3Cpath fill='%23fff6ac' d='m12 7 2 4-2 6-2-6z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=1.2.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=https://kaungmyatshwe1397.github.io/Duskbound/">
+  <title>Duskbound: The Last Minute</title>
 </head>
 <body>
-  <main id="game">
-    <section id="home" aria-label="Hero selection">
-      <div id="vista" aria-hidden="true"></div>
-      <div class="shade"></div>
-      <div class="sky-frame" aria-hidden="true"><canvas id="sky"></canvas></div>
-      <div id="heroArt" aria-hidden="true">
-        <div class="hero-shadow"></div>
-        <canvas id="heroSprite"></canvas>
-        <canvas id="aura"></canvas>
-      </div>
-      <header class="topbar">
-        <div class="brand" aria-label="Duskbound"><i data-icon="crest"></i><span data-name="Duskbound">Duskbound</span></div>
-        <nav class="utilities" aria-label="Game controls">
-          <button id="shards" class="top-button" data-action="mastery" data-tip="Mastery shards"><i data-icon="gem"></i><span id="shardCount">0</span></button>
-          <div class="top-divider"></div>
-          <button class="top-button" id="worldBtn" data-action="stage" aria-label="World Map" aria-keyshortcuts="G" data-tip="World Map · G"><i data-icon="map"></i><span>World Map</span></button>
-          <button class="top-button" id="rushBtn" data-action="rushMenu" aria-label="Rift Rush" data-tip="Rift Rush · 90-second survival"><i data-icon="rift"></i><span>Rift Rush</span></button>
-          <button class="top-button" id="partyBtn" data-action="party" data-tip="Local co-op · Share a keyboard" aria-label="Local co-op"><i data-icon="party"></i><span>Co-op</span></button>
-          <button class="top-button" data-action="guide" aria-label="How to play" data-tip="How to play"><i data-icon="book"></i></button>
-          <button class="top-button" data-action="sound" aria-label="Mute sound" data-tip="Mute sound" id="soundBtn"><i data-icon="sound"></i></button>
-          <button class="top-button" data-action="settings" aria-label="Settings" data-tip="Settings"><i data-icon="settings"></i></button>
-          <button class="top-button" data-action="fullscreen" aria-label="Full screen" data-tip="Full screen" id="fullBtn"><i data-icon="fullscreen"></i></button>
-        </nav>
-      </header>
-      <div class="selection">
-        <div class="eyebrow select-heading"><span>Choose your hero</span><span class="filigree"></span></div>
-        <div id="roster" role="group" aria-label="Five available heroes"></div>
-        <div id="profile" aria-live="polite">
-          <div class="identity"><h1 id="heroName"></h1><span id="role"></span></div>
-          <p id="heroText"></p>
-          <div id="heroStats"></div>
-          <div id="skillList" class="skills" role="group" aria-label="Hero abilities"></div>
-        </div>
-        <div id="menuActions">
-          <button id="start" class="pixel-button primary" data-action="start"><i data-icon="swords"></i><span>Start Run</span></button>
-          <button id="mastery" class="pixel-button" data-action="mastery"><i data-icon="tree"></i><span>Mastery</span></button>
-        </div>
-      </div>
-      <div id="levelSelect" role="group" aria-label="Choose a stage">
-        <button class="step" data-action="prev" aria-label="Previous stage"><i data-icon="left"></i></button>
-        <button id="levelPreview" data-action="stage" aria-label="Choose a stage on the world map" data-tip="Open world map · G">
-          <span class="eyebrow level-index"><span id="stageIndex"></span></span>
-          <span id="levelName"></span>
-          <span id="levelPips"></span>
-        </button>
-        <button class="step" data-action="next" aria-label="Next stage"><i data-icon="right"></i></button>
-      </div>
-    </section>
-    <section id="arena" hidden aria-label="Battle">
-      <canvas id="field" width="1280" height="720" aria-label="Battle arena. Move with WASD or arrows. Press Q, E or R to cast. Space to dash. Escape to pause."></canvas>
-      <div id="hud"></div>
-      <div id="stick" hidden><div></div></div>
-    </section>
-    <div id="overlay" hidden><div id="dialog" class="pane" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></div></div>
-    <input type="file" id="restoreFile" accept=".json,application/json" hidden aria-label="Choose a Duskbound save">
-    <div id="tip" role="tooltip" hidden></div>
-    <div id="toast" role="status" hidden></div>
-    <noscript>Duskbound needs JavaScript enabled in your browser to play.</noscript>
-  </main>
-  <script src="js/data.js?v=1.2.0"></script>
-  <script src="js/icons.js?v=1.2.0"></script>
-  <script src="js/art.js?v=1.2.0"></script>
-  <script src="js/dawn.js?v=1.2.0"></script>
-  <script src="js/audio.js?v=1.2.0"></script>
-  <script src="js/rift.js?v=1.2.0"></script>
-  <script src="js/land.js?v=1.2.0"></script>
-  <script src="js/sim.js?v=1.2.0"></script>
-  <script src="js/render.js?v=1.2.0"></script>
-  <script src="js/views.js?v=1.2.0"></script>
-  <script src="js/atlas.js?v=1.2.0"></script>
-  <script src="js/survey.js?v=1.2.0"></script>
-  <script src="js/app.js?v=1.2.0"></script>
+  <p><a href="https://kaungmyatshwe1397.github.io/Duskbound/">Play Duskbound: The Last Minute</a></p>
 </body>
 </html>
